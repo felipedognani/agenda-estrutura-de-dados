@@ -1,0 +1,409 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Agenda de Tarefas - Estruturas de Dados: Referência ao ficheiro iterador/tarefa.c</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Agenda de Tarefas - Estruturas de Dados
+   </div>
+   <div id="projectbrief">Aplicacao CLI em C11 com Lista Duplamente Encadeada Circular com Sentinela, Iterador e Pilha Dinamica</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Localizar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('tarefa_8c.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">Estruturas de Dados</a> &#124;
+<a href="#func-members">Funções</a>  </div>
+  <div class="headertitle"><div class="title">Referência ao ficheiro tarefa.c</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &lt;stdlib.h&gt;</code><br />
+<code>#include &lt;string.h&gt;</code><br />
+<code>#include &quot;<a class="el" href="tarefa_8h_source.html">tarefa.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Diagrama de dependências de inclusão para tarefa.c:</div>
+<div class="dyncontent">
+<div class="center"><img src="tarefa_8c__incl.png" border="0" usemap="#aiterador_2tarefa_8c" alt=""/></div>
+</div>
+</div>
+<p><a href="tarefa_8c_source.html">Ir para o código fonte deste ficheiro.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Estruturas de Dados</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structtarefa.html">tarefa</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:a218f6f4b8a478c32656431dcb3e1676a" id="r_a218f6f4b8a478c32656431dcb3e1676a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="tarefa_8h.html#a1bc9d25fec6a4ef77dc88acd4fb1bc30">Tarefa</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tarefa_8c.html#a218f6f4b8a478c32656431dcb3e1676a">tarefa_criar</a> (const char *titulo, <a class="el" href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3ee">Prioridade</a> prioridade)</td></tr>
+<tr class="memdesc:a218f6f4b8a478c32656431dcb3e1676a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria uma tarefa pendente.  <br /></td></tr>
+<tr class="separator:a218f6f4b8a478c32656431dcb3e1676a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a69010777432fa89671c001a913112774" id="r_a69010777432fa89671c001a913112774"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tarefa_8c.html#a69010777432fa89671c001a913112774">tarefa_destruir</a> (void *t)</td></tr>
+<tr class="memdesc:a69010777432fa89671c001a913112774"><td class="mdescLeft">&#160;</td><td class="mdescRight">Libera a tarefa e o título dela.  <br /></td></tr>
+<tr class="separator:a69010777432fa89671c001a913112774"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab83ea97cf2d64e90f3ccc4918ad4ecdc" id="r_ab83ea97cf2d64e90f3ccc4918ad4ecdc"><td class="memItemLeft" align="right" valign="top">const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tarefa_8c.html#ab83ea97cf2d64e90f3ccc4918ad4ecdc">tarefa_titulo</a> (const <a class="el" href="tarefa_8h.html#a1bc9d25fec6a4ef77dc88acd4fb1bc30">Tarefa</a> *t)</td></tr>
+<tr class="memdesc:ab83ea97cf2d64e90f3ccc4918ad4ecdc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Consulta o título.  <br /></td></tr>
+<tr class="separator:ab83ea97cf2d64e90f3ccc4918ad4ecdc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af35b417d950747c131ef53d2e18d39b1" id="r_af35b417d950747c131ef53d2e18d39b1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3ee">Prioridade</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tarefa_8c.html#af35b417d950747c131ef53d2e18d39b1">tarefa_prioridade</a> (const <a class="el" href="tarefa_8h.html#a1bc9d25fec6a4ef77dc88acd4fb1bc30">Tarefa</a> *t)</td></tr>
+<tr class="memdesc:af35b417d950747c131ef53d2e18d39b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Consulta a prioridade.  <br /></td></tr>
+<tr class="separator:af35b417d950747c131ef53d2e18d39b1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2640d6eaca6e847ea6d9abcb7548800d" id="r_a2640d6eaca6e847ea6d9abcb7548800d"><td class="memItemLeft" align="right" valign="top">const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tarefa_8c.html#a2640d6eaca6e847ea6d9abcb7548800d">tarefa_prioridade_nome</a> (<a class="el" href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3ee">Prioridade</a> p)</td></tr>
+<tr class="memdesc:a2640d6eaca6e847ea6d9abcb7548800d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Converte uma prioridade em texto.  <br /></td></tr>
+<tr class="separator:a2640d6eaca6e847ea6d9abcb7548800d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a613a9e6e9496d17126ccd272d85626c1" id="r_a613a9e6e9496d17126ccd272d85626c1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tarefa_8c.html#a613a9e6e9496d17126ccd272d85626c1">tarefa_concluir</a> (<a class="el" href="tarefa_8h.html#a1bc9d25fec6a4ef77dc88acd4fb1bc30">Tarefa</a> *t, int data)</td></tr>
+<tr class="memdesc:a613a9e6e9496d17126ccd272d85626c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marca a tarefa como concluída na data informada.  <br /></td></tr>
+<tr class="separator:a613a9e6e9496d17126ccd272d85626c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad850021b5a94faac8f31c053d1187946" id="r_ad850021b5a94faac8f31c053d1187946"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tarefa_8c.html#ad850021b5a94faac8f31c053d1187946">tarefa_concluida</a> (const <a class="el" href="tarefa_8h.html#a1bc9d25fec6a4ef77dc88acd4fb1bc30">Tarefa</a> *t)</td></tr>
+<tr class="memdesc:ad850021b5a94faac8f31c053d1187946"><td class="mdescLeft">&#160;</td><td class="mdescRight">Informa se a tarefa foi concluída.  <br /></td></tr>
+<tr class="separator:ad850021b5a94faac8f31c053d1187946"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a33fe34c7627a0b124cfd15a0402f3cf0" id="r_a33fe34c7627a0b124cfd15a0402f3cf0"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tarefa_8c.html#a33fe34c7627a0b124cfd15a0402f3cf0">tarefa_data_conclusao</a> (const <a class="el" href="tarefa_8h.html#a1bc9d25fec6a4ef77dc88acd4fb1bc30">Tarefa</a> *t)</td></tr>
+<tr class="memdesc:a33fe34c7627a0b124cfd15a0402f3cf0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Consulta a data de conclusão.  <br /></td></tr>
+<tr class="separator:a33fe34c7627a0b124cfd15a0402f3cf0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<h2 class="groupheader">Documentação das funções</h2>
+<a id="ad850021b5a94faac8f31c053d1187946" name="ad850021b5a94faac8f31c053d1187946"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad850021b5a94faac8f31c053d1187946">&#9670;&#160;</a></span>tarefa_concluida()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool tarefa_concluida </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="tarefa_8h.html#a1bc9d25fec6a4ef77dc88acd4fb1bc30">Tarefa</a> *&#160;</td>
+          <td class="paramname"><em>t</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Informa se a tarefa foi concluída. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">t</td><td>tarefa </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>true se concluída; false se pendente ou se t for NULL </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="tarefa_8c_source.html#l00084">84</a> do ficheiro <a class="el" href="tarefa_8c_source.html">tarefa.c</a>.</p>
+
+</div>
+</div>
+<a id="a613a9e6e9496d17126ccd272d85626c1" name="a613a9e6e9496d17126ccd272d85626c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a613a9e6e9496d17126ccd272d85626c1">&#9670;&#160;</a></span>tarefa_concluir()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void tarefa_concluir </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="tarefa_8h.html#a1bc9d25fec6a4ef77dc88acd4fb1bc30">Tarefa</a> *&#160;</td>
+          <td class="paramname"><em>t</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>data</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Marca a tarefa como concluída na data informada. </p>
+<p>Se a tarefa já estiver concluída, a data é substituída. Se t for NULL ou data &lt;= 0, não faz nada. A função não verifica se a data existe no calendário.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">t</td><td>tarefa </td></tr>
+    <tr><td class="paramname">data</td><td>data de conclusão no formato AAAAMMDD </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definido na linha <a class="el" href="tarefa_8c_source.html#l00078">78</a> do ficheiro <a class="el" href="tarefa_8c_source.html">tarefa.c</a>.</p>
+
+</div>
+</div>
+<a id="a218f6f4b8a478c32656431dcb3e1676a" name="a218f6f4b8a478c32656431dcb3e1676a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a218f6f4b8a478c32656431dcb3e1676a">&#9670;&#160;</a></span>tarefa_criar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="tarefa_8h.html#a1bc9d25fec6a4ef77dc88acd4fb1bc30">Tarefa</a> * tarefa_criar </td>
+          <td>(</td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>titulo</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3ee">Prioridade</a>&#160;</td>
+          <td class="paramname"><em>prioridade</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cria uma tarefa pendente. </p>
+<p>A tarefa guarda uma cópia própria do título, então quem chamou pode reutilizar ou liberar a string original.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">titulo</td><td>texto da tarefa (não pode ser NULL nem vazio) </td></tr>
+    <tr><td class="paramname">prioridade</td><td>PRIORIDADE_URGENTE, PRIORIDADE_MEDIO ou PRIORIDADE_TRANQUILO </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>a nova tarefa, ou NULL se algum parâmetro for inválido ou a alocação falhar </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="tarefa_8c_source.html#l00011">11</a> do ficheiro <a class="el" href="tarefa_8c_source.html">tarefa.c</a>.</p>
+
+</div>
+</div>
+<a id="a33fe34c7627a0b124cfd15a0402f3cf0" name="a33fe34c7627a0b124cfd15a0402f3cf0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33fe34c7627a0b124cfd15a0402f3cf0">&#9670;&#160;</a></span>tarefa_data_conclusao()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int tarefa_data_conclusao </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="tarefa_8h.html#a1bc9d25fec6a4ef77dc88acd4fb1bc30">Tarefa</a> *&#160;</td>
+          <td class="paramname"><em>t</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Consulta a data de conclusão. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">t</td><td>tarefa </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>a data no formato AAAAMMDD; 0 se pendente ou se t for NULL </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="tarefa_8c_source.html#l00092">92</a> do ficheiro <a class="el" href="tarefa_8c_source.html">tarefa.c</a>.</p>
+
+</div>
+</div>
+<a id="a69010777432fa89671c001a913112774" name="a69010777432fa89671c001a913112774"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a69010777432fa89671c001a913112774">&#9670;&#160;</a></span>tarefa_destruir()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void tarefa_destruir </td>
+          <td>(</td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname"><em>t</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Libera a tarefa e o título dela. </p>
+<p>Recebe void * para servir de callback em lista_destruir e pilha_destruir. O ponteiro de quem chamou NÃO é alterado e não deve mais ser usado.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">t</td><td>tarefa a destruir (se NULL, não faz nada) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definido na linha <a class="el" href="tarefa_8c_source.html#l00037">37</a> do ficheiro <a class="el" href="tarefa_8c_source.html">tarefa.c</a>.</p>
+
+</div>
+</div>
+<a id="af35b417d950747c131ef53d2e18d39b1" name="af35b417d950747c131ef53d2e18d39b1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af35b417d950747c131ef53d2e18d39b1">&#9670;&#160;</a></span>tarefa_prioridade()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3ee">Prioridade</a> tarefa_prioridade </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="tarefa_8h.html#a1bc9d25fec6a4ef77dc88acd4fb1bc30">Tarefa</a> *&#160;</td>
+          <td class="paramname"><em>t</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Consulta a prioridade. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">t</td><td>tarefa </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>a prioridade, ou PRIORIDADE_TRANQUILO se t for NULL </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="tarefa_8c_source.html#l00056">56</a> do ficheiro <a class="el" href="tarefa_8c_source.html">tarefa.c</a>.</p>
+
+</div>
+</div>
+<a id="a2640d6eaca6e847ea6d9abcb7548800d" name="a2640d6eaca6e847ea6d9abcb7548800d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2640d6eaca6e847ea6d9abcb7548800d">&#9670;&#160;</a></span>tarefa_prioridade_nome()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const char * tarefa_prioridade_nome </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3ee">Prioridade</a>&#160;</td>
+          <td class="paramname"><em>p</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Converte uma prioridade em texto. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">p</td><td>prioridade </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>"URGENTE", "MEDIO" ou "TRANQUILO"; "?" para qualquer outro valor. A string é fixa: não altere nem libere. </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="tarefa_8c_source.html#l00064">64</a> do ficheiro <a class="el" href="tarefa_8c_source.html">tarefa.c</a>.</p>
+
+</div>
+</div>
+<a id="ab83ea97cf2d64e90f3ccc4918ad4ecdc" name="ab83ea97cf2d64e90f3ccc4918ad4ecdc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab83ea97cf2d64e90f3ccc4918ad4ecdc">&#9670;&#160;</a></span>tarefa_titulo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const char * tarefa_titulo </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="tarefa_8h.html#a1bc9d25fec6a4ef77dc88acd4fb1bc30">Tarefa</a> *&#160;</td>
+          <td class="paramname"><em>t</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Consulta o título. </p>
+<p>A string pertence à tarefa: não altere nem libere. Ela vale até a tarefa ser destruída.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">t</td><td>tarefa </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>o título, ou NULL se t for NULL </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="tarefa_8c_source.html#l00048">48</a> do ficheiro <a class="el" href="tarefa_8c_source.html">tarefa.c</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_e3eeb5751defee4d4e169e23c1370b4f.html">iterador</a></li><li class="navelem"><a class="el" href="tarefa_8c.html">tarefa.c</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

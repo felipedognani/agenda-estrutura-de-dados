@@ -1,0 +1,158 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Agenda de Tarefas - Estruturas de Dados: Código-Fonte de include/tarefa.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Agenda de Tarefas - Estruturas de Dados
+   </div>
+   <div id="projectbrief">Aplicacao CLI em C11 com Lista Duplamente Encadeada Circular com Sentinela, Iterador e Pilha Dinamica</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Localizar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('tarefa_8h_source.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">tarefa.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="tarefa_8h.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef TAREFA_H</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define TAREFA_H</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;stdbool.h&gt;</span>   <span class="comment">/* bool */</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="foldopen" id="foldopen00020" data-start="{" data-end="};">
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3ee">   20</a></span><span class="keyword">typedef</span> <span class="keyword">enum</span> {</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3eea54837793144f0fd9592525027294f013">   21</a></span>    <a class="code hl_enumvalue" href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3eea54837793144f0fd9592525027294f013">PRIORIDADE_URGENTE</a>   = 0,</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3eea52803758132f74ffc55ecbcaa8630122">   22</a></span>    <a class="code hl_enumvalue" href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3eea52803758132f74ffc55ecbcaa8630122">PRIORIDADE_MEDIO</a>     = 1,</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <a class="code hl_enumvalue" href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3eeaff6bb54ac281d8cec23b18862c0532f6">PRIORIDADE_TRANQUILO</a> = 2</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3eeaff6bb54ac281d8cec23b18862c0532f6">   24</a></span>} <a class="code hl_enumeration" href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3ee">Prioridade</a>;</div>
+</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span> </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="tarefa_8h.html#a1bc9d25fec6a4ef77dc88acd4fb1bc30">   26</a></span><span class="keyword">typedef</span> <span class="keyword">struct </span><a class="code hl_struct" href="structtarefa.html">tarefa</a> <a class="code hl_struct" href="structtarefa.html">Tarefa</a>;   <span class="comment">/* tipo opaco, definido em tarefa.c */</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><a class="code hl_struct" href="structtarefa.html">Tarefa</a> *<a class="code hl_function" href="tarefa_8h.html#a218f6f4b8a478c32656431dcb3e1676a">tarefa_criar</a>(<span class="keyword">const</span> <span class="keywordtype">char</span> *<a class="code hl_variable" href="structtarefa.html#a57cc5ac85da85e3ad1860a969be5cd9b">titulo</a>, <a class="code hl_enumeration" href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3ee">Prioridade</a> <a class="code hl_variable" href="structtarefa.html#aea9fa96c344b94339e53a822174e31cd">prioridade</a>);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="keywordtype">void</span> <a class="code hl_function" href="tarefa_8h.html#a69010777432fa89671c001a913112774">tarefa_destruir</a>(<span class="keywordtype">void</span> *t);</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span><span class="keyword">const</span> <span class="keywordtype">char</span> *<a class="code hl_function" href="tarefa_8h.html#ab83ea97cf2d64e90f3ccc4918ad4ecdc">tarefa_titulo</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structtarefa.html">Tarefa</a> *t);</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span> </div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><a class="code hl_enumeration" href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3ee">Prioridade</a> <a class="code hl_function" href="tarefa_8h.html#af35b417d950747c131ef53d2e18d39b1">tarefa_prioridade</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structtarefa.html">Tarefa</a> *t);</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><span class="keyword">const</span> <span class="keywordtype">char</span> *<a class="code hl_function" href="tarefa_8h.html#a2640d6eaca6e847ea6d9abcb7548800d">tarefa_prioridade_nome</a>(<a class="code hl_enumeration" href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3ee">Prioridade</a> p);</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span> </div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span><span class="keywordtype">void</span> <a class="code hl_function" href="tarefa_8h.html#a613a9e6e9496d17126ccd272d85626c1">tarefa_concluir</a>(<a class="code hl_struct" href="structtarefa.html">Tarefa</a> *t, <span class="keywordtype">int</span> data);</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span> </div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span><span class="keywordtype">bool</span> <a class="code hl_function" href="tarefa_8h.html#ad850021b5a94faac8f31c053d1187946">tarefa_concluida</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structtarefa.html">Tarefa</a> *t);</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span> </div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span><span class="keywordtype">int</span> <a class="code hl_function" href="tarefa_8h.html#a33fe34c7627a0b124cfd15a0402f3cf0">tarefa_data_conclusao</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structtarefa.html">Tarefa</a> *t);</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span> </div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span><span class="preprocessor">#endif </span><span class="comment">/* TAREFA_H */</span><span class="preprocessor"></span></div>
+<div class="ttc" id="astructtarefa_html"><div class="ttname"><a href="structtarefa.html">tarefa</a></div><div class="ttdef"><b>Definição</b> <a href="tarefa_8c_source.html#l00005">tarefa.c:5</a></div></div>
+<div class="ttc" id="astructtarefa_html_a57cc5ac85da85e3ad1860a969be5cd9b"><div class="ttname"><a href="structtarefa.html#a57cc5ac85da85e3ad1860a969be5cd9b">tarefa::titulo</a></div><div class="ttdeci">char * titulo</div><div class="ttdef"><b>Definição</b> <a href="tarefa_8c_source.html#l00006">tarefa.c:6</a></div></div>
+<div class="ttc" id="astructtarefa_html_aea9fa96c344b94339e53a822174e31cd"><div class="ttname"><a href="structtarefa.html#aea9fa96c344b94339e53a822174e31cd">tarefa::prioridade</a></div><div class="ttdeci">Prioridade prioridade</div><div class="ttdef"><b>Definição</b> <a href="tarefa_8c_source.html#l00007">tarefa.c:7</a></div></div>
+<div class="ttc" id="atarefa_8h_html_a218f6f4b8a478c32656431dcb3e1676a"><div class="ttname"><a href="tarefa_8h.html#a218f6f4b8a478c32656431dcb3e1676a">tarefa_criar</a></div><div class="ttdeci">Tarefa * tarefa_criar(const char *titulo, Prioridade prioridade)</div><div class="ttdoc">Cria uma tarefa pendente.</div><div class="ttdef"><b>Definição</b> <a href="tarefa_8c_source.html#l00011">tarefa.c:11</a></div></div>
+<div class="ttc" id="atarefa_8h_html_a2640d6eaca6e847ea6d9abcb7548800d"><div class="ttname"><a href="tarefa_8h.html#a2640d6eaca6e847ea6d9abcb7548800d">tarefa_prioridade_nome</a></div><div class="ttdeci">const char * tarefa_prioridade_nome(Prioridade p)</div><div class="ttdoc">Converte uma prioridade em texto.</div><div class="ttdef"><b>Definição</b> <a href="tarefa_8c_source.html#l00064">tarefa.c:64</a></div></div>
+<div class="ttc" id="atarefa_8h_html_a33fe34c7627a0b124cfd15a0402f3cf0"><div class="ttname"><a href="tarefa_8h.html#a33fe34c7627a0b124cfd15a0402f3cf0">tarefa_data_conclusao</a></div><div class="ttdeci">int tarefa_data_conclusao(const Tarefa *t)</div><div class="ttdoc">Consulta a data de conclusão.</div><div class="ttdef"><b>Definição</b> <a href="tarefa_8c_source.html#l00092">tarefa.c:92</a></div></div>
+<div class="ttc" id="atarefa_8h_html_a613a9e6e9496d17126ccd272d85626c1"><div class="ttname"><a href="tarefa_8h.html#a613a9e6e9496d17126ccd272d85626c1">tarefa_concluir</a></div><div class="ttdeci">void tarefa_concluir(Tarefa *t, int data)</div><div class="ttdoc">Marca a tarefa como concluída na data informada.</div><div class="ttdef"><b>Definição</b> <a href="tarefa_8c_source.html#l00078">tarefa.c:78</a></div></div>
+<div class="ttc" id="atarefa_8h_html_a69010777432fa89671c001a913112774"><div class="ttname"><a href="tarefa_8h.html#a69010777432fa89671c001a913112774">tarefa_destruir</a></div><div class="ttdeci">void tarefa_destruir(void *t)</div><div class="ttdoc">Libera a tarefa e o título dela.</div><div class="ttdef"><b>Definição</b> <a href="tarefa_8c_source.html#l00037">tarefa.c:37</a></div></div>
+<div class="ttc" id="atarefa_8h_html_ab83ea97cf2d64e90f3ccc4918ad4ecdc"><div class="ttname"><a href="tarefa_8h.html#ab83ea97cf2d64e90f3ccc4918ad4ecdc">tarefa_titulo</a></div><div class="ttdeci">const char * tarefa_titulo(const Tarefa *t)</div><div class="ttdoc">Consulta o título.</div><div class="ttdef"><b>Definição</b> <a href="tarefa_8c_source.html#l00048">tarefa.c:48</a></div></div>
+<div class="ttc" id="atarefa_8h_html_ad850021b5a94faac8f31c053d1187946"><div class="ttname"><a href="tarefa_8h.html#ad850021b5a94faac8f31c053d1187946">tarefa_concluida</a></div><div class="ttdeci">bool tarefa_concluida(const Tarefa *t)</div><div class="ttdoc">Informa se a tarefa foi concluída.</div><div class="ttdef"><b>Definição</b> <a href="tarefa_8c_source.html#l00084">tarefa.c:84</a></div></div>
+<div class="ttc" id="atarefa_8h_html_ad89d1d0c04fe1ea4e2f1d2d503c8b3ee"><div class="ttname"><a href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3ee">Prioridade</a></div><div class="ttdeci">Prioridade</div><div class="ttdoc">Prioridade de uma tarefa.</div><div class="ttdef"><b>Definição</b> <a href="tarefa_8h_source.html#l00020">tarefa.h:20</a></div></div>
+<div class="ttc" id="atarefa_8h_html_ad89d1d0c04fe1ea4e2f1d2d503c8b3eea52803758132f74ffc55ecbcaa8630122"><div class="ttname"><a href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3eea52803758132f74ffc55ecbcaa8630122">PRIORIDADE_MEDIO</a></div><div class="ttdeci">@ PRIORIDADE_MEDIO</div><div class="ttdef"><b>Definição</b> <a href="tarefa_8h_source.html#l00022">tarefa.h:22</a></div></div>
+<div class="ttc" id="atarefa_8h_html_ad89d1d0c04fe1ea4e2f1d2d503c8b3eea54837793144f0fd9592525027294f013"><div class="ttname"><a href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3eea54837793144f0fd9592525027294f013">PRIORIDADE_URGENTE</a></div><div class="ttdeci">@ PRIORIDADE_URGENTE</div><div class="ttdef"><b>Definição</b> <a href="tarefa_8h_source.html#l00021">tarefa.h:21</a></div></div>
+<div class="ttc" id="atarefa_8h_html_ad89d1d0c04fe1ea4e2f1d2d503c8b3eeaff6bb54ac281d8cec23b18862c0532f6"><div class="ttname"><a href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3eeaff6bb54ac281d8cec23b18862c0532f6">PRIORIDADE_TRANQUILO</a></div><div class="ttdeci">@ PRIORIDADE_TRANQUILO</div><div class="ttdef"><b>Definição</b> <a href="tarefa_8h_source.html#l00024">tarefa.h:23</a></div></div>
+<div class="ttc" id="atarefa_8h_html_af35b417d950747c131ef53d2e18d39b1"><div class="ttname"><a href="tarefa_8h.html#af35b417d950747c131ef53d2e18d39b1">tarefa_prioridade</a></div><div class="ttdeci">Prioridade tarefa_prioridade(const Tarefa *t)</div><div class="ttdoc">Consulta a prioridade.</div><div class="ttdef"><b>Definição</b> <a href="tarefa_8c_source.html#l00056">tarefa.c:56</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="tarefa_8h.html">tarefa.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,448 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Agenda de Tarefas - Estruturas de Dados: Referência ao ficheiro include/app.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Agenda de Tarefas - Estruturas de Dados
+   </div>
+   <div id="projectbrief">Aplicacao CLI em C11 com Lista Duplamente Encadeada Circular com Sentinela, Iterador e Pilha Dinamica</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Localizar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('app_8h.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Funções</a>  </div>
+  <div class="headertitle"><div class="title">Referência ao ficheiro app.h</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Funções da aplicação: mensagens, comandos e menu da agenda.  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &lt;stddef.h&gt;</code><br />
+<code>#include &quot;<a class="el" href="lista_8h_source.html">lista.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="pilha_8h_source.html">pilha.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="status_8h_source.html">status.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="tarefa_8h_source.html">tarefa.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Diagrama de dependências de inclusão para app.h:</div>
+<div class="dyncontent">
+<div class="center"><img src="app_8h__incl.png" border="0" usemap="#ainclude_2app_8h" alt=""/></div>
+</div>
+</div><div class="textblock"><div class="dynheader">
+Este grafo mostra quais são os ficheiros que incluem directamente ou indirectamente este ficheiro:</div>
+<div class="dyncontent">
+<div class="center"><img src="app_8h__dep__incl.png" border="0" usemap="#ainclude_2app_8hdep" alt=""/></div>
+</div>
+</div>
+<p><a href="app_8h_source.html">Ir para o código fonte deste ficheiro.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:afcad84183a52875a7a37c2bcd3747011" id="r_afcad84183a52875a7a37c2bcd3747011"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="app_8h.html#afcad84183a52875a7a37c2bcd3747011">app_saudar</a> (void)</td></tr>
+<tr class="memdesc:afcad84183a52875a7a37c2bcd3747011"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mostra uma saudação de acordo com a hora local.  <br /></td></tr>
+<tr class="separator:afcad84183a52875a7a37c2bcd3747011"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a509d605cd75c497d33a5b6907ecbdaed" id="r_a509d605cd75c497d33a5b6907ecbdaed"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="app_8h.html#a509d605cd75c497d33a5b6907ecbdaed">app_mostrar_feito_ontem</a> (const <a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> *feito)</td></tr>
+<tr class="memdesc:a509d605cd75c497d33a5b6907ecbdaed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Imprime as tarefas concluídas ontem.  <br /></td></tr>
+<tr class="separator:a509d605cd75c497d33a5b6907ecbdaed"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7d93ab9d177effcdaf78c9f0ed9a027f" id="r_a7d93ab9d177effcdaf78c9f0ed9a027f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="app_8h.html#a7d93ab9d177effcdaf78c9f0ed9a027f">app_mostrar_feito_hoje</a> (const <a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> *feito)</td></tr>
+<tr class="memdesc:a7d93ab9d177effcdaf78c9f0ed9a027f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Imprime as tarefas concluídas hoje.  <br /></td></tr>
+<tr class="separator:a7d93ab9d177effcdaf78c9f0ed9a027f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae2db626fb9038f7a55d171797305adf2" id="r_ae2db626fb9038f7a55d171797305adf2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="app_8h.html#ae2db626fb9038f7a55d171797305adf2">app_imprimir_agenda</a> (<a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *agenda)</td></tr>
+<tr class="memdesc:ae2db626fb9038f7a55d171797305adf2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Imprime as tarefas pendentes, numeradas a partir de 1.  <br /></td></tr>
+<tr class="separator:ae2db626fb9038f7a55d171797305adf2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaed87ef03575543541da7c27895a7e8e" id="r_aaed87ef03575543541da7c27895a7e8e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70b">Status</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="app_8h.html#aaed87ef03575543541da7c27895a7e8e">app_adicionar</a> (<a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *agenda, const char *titulo, <a class="el" href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3ee">Prioridade</a> prioridade)</td></tr>
+<tr class="memdesc:aaed87ef03575543541da7c27895a7e8e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria uma tarefa e a insere na agenda conforme a prioridade.  <br /></td></tr>
+<tr class="separator:aaed87ef03575543541da7c27895a7e8e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a024e04bf2fe238bfb9ade0333df12018" id="r_a024e04bf2fe238bfb9ade0333df12018"><td class="memItemLeft" align="right" valign="top"><a class="el" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70b">Status</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="app_8h.html#a024e04bf2fe238bfb9ade0333df12018">app_remover</a> (<a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *agenda, size_t numero)</td></tr>
+<tr class="memdesc:a024e04bf2fe238bfb9ade0333df12018"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove da agenda, e destrói, a tarefa de número informado.  <br /></td></tr>
+<tr class="separator:a024e04bf2fe238bfb9ade0333df12018"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9357163dc01924e9a68a43f63d3c9395" id="r_a9357163dc01924e9a68a43f63d3c9395"><td class="memItemLeft" align="right" valign="top"><a class="el" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70b">Status</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="app_8h.html#a9357163dc01924e9a68a43f63d3c9395">app_concluir</a> (<a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *agenda, <a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> *feito, size_t numero)</td></tr>
+<tr class="memdesc:a9357163dc01924e9a68a43f63d3c9395"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move uma tarefa da agenda para a pilha de feitas.  <br /></td></tr>
+<tr class="separator:a9357163dc01924e9a68a43f63d3c9395"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9f8052513b9fc14d7c5dcc486003a1a3" id="r_a9f8052513b9fc14d7c5dcc486003a1a3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="app_8h.html#a9f8052513b9fc14d7c5dcc486003a1a3">app_executar</a> (<a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *agenda, <a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> *feito)</td></tr>
+<tr class="memdesc:a9f8052513b9fc14d7c5dcc486003a1a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Executa o laço do menu até o usuário sair.  <br /></td></tr>
+<tr class="separator:a9f8052513b9fc14d7c5dcc486003a1a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Funções da aplicação: mensagens, comandos e menu da agenda. </p>
+<p>Os números informados pelo usuário começam em 1 (1 = topo da agenda). </p>
+
+<p class="definition">Definido no ficheiro <a class="el" href="app_8h_source.html">app.h</a>.</p>
+</div><h2 class="groupheader">Documentação das funções</h2>
+<a id="aaed87ef03575543541da7c27895a7e8e" name="aaed87ef03575543541da7c27895a7e8e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaed87ef03575543541da7c27895a7e8e">&#9670;&#160;</a></span>app_adicionar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70b">Status</a> app_adicionar </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *&#160;</td>
+          <td class="paramname"><em>agenda</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>titulo</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="tarefa_8h.html#ad89d1d0c04fe1ea4e2f1d2d503c8b3ee">Prioridade</a>&#160;</td>
+          <td class="paramname"><em>prioridade</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cria uma tarefa e a insere na agenda conforme a prioridade. </p>
+<p>A agenda fica ordenada em urgentes, médias e tranquilas. Dentro da mesma prioridade, vale a ordem de chegada.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">agenda</td><td>lista de tarefas pendentes (não pode ser NULL) </td></tr>
+    <tr><td class="paramname">titulo</td><td>texto da tarefa: não pode ser NULL nem vazio, não pode conter '|' nem quebra de linha, máximo de 200 bytes </td></tr>
+    <tr><td class="paramname">prioridade</td><td>prioridade da tarefa (valor do enum Prioridade) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>STATUS_OK em caso de sucesso; STATUS_ERRO_PARAMETRO se algum argumento for inválido; STATUS_ERRO_ALOCACAO se faltar memória (a agenda fica intacta). </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="app_8c_source.html#l00240">240</a> do ficheiro <a class="el" href="app_8c_source.html">app.c</a>.</p>
+
+</div>
+</div>
+<a id="a9357163dc01924e9a68a43f63d3c9395" name="a9357163dc01924e9a68a43f63d3c9395"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9357163dc01924e9a68a43f63d3c9395">&#9670;&#160;</a></span>app_concluir()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70b">Status</a> app_concluir </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *&#160;</td>
+          <td class="paramname"><em>agenda</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> *&#160;</td>
+          <td class="paramname"><em>feito</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>numero</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Move uma tarefa da agenda para a pilha de feitas. </p>
+<p>A tarefa recebe a data de hoje como data de conclusão. Se não for possível empilhá-la, ela volta para a mesma posição da agenda, sem data. Se nem a devolução for possível, a tarefa é destruída para não vazar memória.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">agenda</td><td>lista de tarefas pendentes (não pode ser NULL) </td></tr>
+    <tr><td class="paramname">feito</td><td>pilha de tarefas feitas (não pode ser NULL) </td></tr>
+    <tr><td class="paramname">numero</td><td>posição da tarefa, começando em 1 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>STATUS_OK em caso de sucesso; STATUS_ERRO_PARAMETRO se agenda ou feito forem NULL; STATUS_ERRO_POSICAO se numero for 0 ou não existir; STATUS_ERRO_VAZIA se a agenda estiver vazia; STATUS_ERRO_ALOCACAO se faltar memória. </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="app_8c_source.html#l00336">336</a> do ficheiro <a class="el" href="app_8c_source.html">app.c</a>.</p>
+
+</div>
+</div>
+<a id="a9f8052513b9fc14d7c5dcc486003a1a3" name="a9f8052513b9fc14d7c5dcc486003a1a3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9f8052513b9fc14d7c5dcc486003a1a3">&#9670;&#160;</a></span>app_executar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void app_executar </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *&#160;</td>
+          <td class="paramname"><em>agenda</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> *&#160;</td>
+          <td class="paramname"><em>feito</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Executa o laço do menu até o usuário sair. </p>
+<p>O laço termina com a opção 0 ou no fim da entrada (Ctrl+D). Esta função não salva nem destrói as estruturas: isso é responsabilidade da main.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">agenda</td><td>lista de tarefas pendentes (não pode ser NULL) </td></tr>
+    <tr><td class="paramname">feito</td><td>pilha de tarefas feitas (não pode ser NULL) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definido na linha <a class="el" href="app_8c_source.html#l00405">405</a> do ficheiro <a class="el" href="app_8c_source.html">app.c</a>.</p>
+
+</div>
+</div>
+<a id="ae2db626fb9038f7a55d171797305adf2" name="ae2db626fb9038f7a55d171797305adf2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae2db626fb9038f7a55d171797305adf2">&#9670;&#160;</a></span>app_imprimir_agenda()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void app_imprimir_agenda </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *&#160;</td>
+          <td class="paramname"><em>agenda</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Imprime as tarefas pendentes, numeradas a partir de 1. </p>
+<p>Cada linha mostra número, prioridade e título. Se a agenda estiver vazia, avisa o usuário. Não modifica a lista (é recebida sem const apenas porque é percorrida com um Iterador).</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">agenda</td><td>lista de tarefas pendentes (não pode ser NULL) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definido na linha <a class="el" href="app_8c_source.html#l00203">203</a> do ficheiro <a class="el" href="app_8c_source.html">app.c</a>.</p>
+
+</div>
+</div>
+<a id="a7d93ab9d177effcdaf78c9f0ed9a027f" name="a7d93ab9d177effcdaf78c9f0ed9a027f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d93ab9d177effcdaf78c9f0ed9a027f">&#9670;&#160;</a></span>app_mostrar_feito_hoje()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void app_mostrar_feito_hoje </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> *&#160;</td>
+          <td class="paramname"><em>feito</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Imprime as tarefas concluídas hoje. </p>
+<p>Se não houver nenhuma, avisa o usuário. Não modifica a pilha.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">feito</td><td>pilha de tarefas feitas (não pode ser NULL) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definido na linha <a class="el" href="app_8c_source.html#l00197">197</a> do ficheiro <a class="el" href="app_8c_source.html">app.c</a>.</p>
+
+</div>
+</div>
+<a id="a509d605cd75c497d33a5b6907ecbdaed" name="a509d605cd75c497d33a5b6907ecbdaed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a509d605cd75c497d33a5b6907ecbdaed">&#9670;&#160;</a></span>app_mostrar_feito_ontem()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void app_mostrar_feito_ontem </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> *&#160;</td>
+          <td class="paramname"><em>feito</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Imprime as tarefas concluídas ontem. </p>
+<p>Se não houver nenhuma, avisa o usuário. Não modifica a pilha.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">feito</td><td>pilha de tarefas feitas (não pode ser NULL) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definido na linha <a class="el" href="app_8c_source.html#l00191">191</a> do ficheiro <a class="el" href="app_8c_source.html">app.c</a>.</p>
+
+</div>
+</div>
+<a id="a024e04bf2fe238bfb9ade0333df12018" name="a024e04bf2fe238bfb9ade0333df12018"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a024e04bf2fe238bfb9ade0333df12018">&#9670;&#160;</a></span>app_remover()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70b">Status</a> app_remover </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *&#160;</td>
+          <td class="paramname"><em>agenda</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>numero</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Remove da agenda, e destrói, a tarefa de número informado. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">agenda</td><td>lista de tarefas pendentes (não pode ser NULL) </td></tr>
+    <tr><td class="paramname">numero</td><td>posição da tarefa, começando em 1 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>STATUS_OK em caso de sucesso; STATUS_ERRO_PARAMETRO se agenda for NULL; STATUS_ERRO_POSICAO se numero for 0 ou não existir; STATUS_ERRO_VAZIA se a agenda estiver vazia; STATUS_ERRO_ALOCACAO se não for possível criar o iterador. </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="app_8c_source.html#l00292">292</a> do ficheiro <a class="el" href="app_8c_source.html">app.c</a>.</p>
+
+</div>
+</div>
+<a id="afcad84183a52875a7a37c2bcd3747011" name="afcad84183a52875a7a37c2bcd3747011"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afcad84183a52875a7a37c2bcd3747011">&#9670;&#160;</a></span>app_saudar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void app_saudar </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Mostra uma saudação de acordo com a hora local. </p>
+<p>Das 5h às 11h59 "Bom dia", das 12h às 17h59 "Boa tarde" e nos demais horários "Boa noite", seguida do convite para registrar as tarefas do dia. </p>
+
+<p class="definition">Definido na linha <a class="el" href="app_8c_source.html#l00178">178</a> do ficheiro <a class="el" href="app_8c_source.html">app.c</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="app_8h.html">app.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,575 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Agenda de Tarefas - Estruturas de Dados: Referência ao ficheiro lista/lista.c</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Agenda de Tarefas - Estruturas de Dados
+   </div>
+   <div id="projectbrief">Aplicacao CLI em C11 com Lista Duplamente Encadeada Circular com Sentinela, Iterador e Pilha Dinamica</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Localizar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('lista_8c.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Funções</a>  </div>
+  <div class="headertitle"><div class="title">Referência ao ficheiro lista.c</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &lt;stdlib.h&gt;</code><br />
+<code>#include &quot;<a class="el" href="lista__interno_8h_source.html">lista_interno.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Diagrama de dependências de inclusão para lista.c:</div>
+<div class="dyncontent">
+<div class="center"><img src="lista_8c__incl.png" border="0" usemap="#alista_2lista_8c" alt=""/></div>
+</div>
+</div>
+<p><a href="lista_8c_source.html">Ir para o código fonte deste ficheiro.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:a011f8e8dca2cc3c26701e8a78ed09999" id="r_a011f8e8dca2cc3c26701e8a78ed09999"><td class="memItemLeft" align="right" valign="top"><a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="lista_8c.html#a011f8e8dca2cc3c26701e8a78ed09999">lista_criar</a> (void)</td></tr>
+<tr class="memdesc:a011f8e8dca2cc3c26701e8a78ed09999"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria uma nova lista vazia.  <br /></td></tr>
+<tr class="separator:a011f8e8dca2cc3c26701e8a78ed09999"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0ab429372ed2b2a15c16d481d93ab783" id="r_a0ab429372ed2b2a15c16d481d93ab783"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="lista_8c.html#a0ab429372ed2b2a15c16d481d93ab783">lista_destruir</a> (<a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> **l, void(*liberar)(void *))</td></tr>
+<tr class="memdesc:a0ab429372ed2b2a15c16d481d93ab783"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destrói uma lista e libera sua memória.  <br /></td></tr>
+<tr class="separator:a0ab429372ed2b2a15c16d481d93ab783"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a18429675092b9480932e2f3c6d48dd6a" id="r_a18429675092b9480932e2f3c6d48dd6a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70b">Status</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="lista_8c.html#a18429675092b9480932e2f3c6d48dd6a">lista_inserir_inicio</a> (<a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *l, void *item)</td></tr>
+<tr class="memdesc:a18429675092b9480932e2f3c6d48dd6a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Insere um elemento no início da lista.  <br /></td></tr>
+<tr class="separator:a18429675092b9480932e2f3c6d48dd6a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0900043db32cbca470522a2f532e7d40" id="r_a0900043db32cbca470522a2f532e7d40"><td class="memItemLeft" align="right" valign="top"><a class="el" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70b">Status</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="lista_8c.html#a0900043db32cbca470522a2f532e7d40">lista_inserir_fim</a> (<a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *l, void *item)</td></tr>
+<tr class="memdesc:a0900043db32cbca470522a2f532e7d40"><td class="mdescLeft">&#160;</td><td class="mdescRight">Insere um elemento no fim da lista.  <br /></td></tr>
+<tr class="separator:a0900043db32cbca470522a2f532e7d40"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4fbf0a1d0af316f3aff87891406a6d61" id="r_a4fbf0a1d0af316f3aff87891406a6d61"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="lista_8c.html#a4fbf0a1d0af316f3aff87891406a6d61">lista_remover_inicio</a> (<a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *l)</td></tr>
+<tr class="memdesc:a4fbf0a1d0af316f3aff87891406a6d61"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove o primeiro elemento da lista.  <br /></td></tr>
+<tr class="separator:a4fbf0a1d0af316f3aff87891406a6d61"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a96fd63ea840249de9d3bef634dbaab33" id="r_a96fd63ea840249de9d3bef634dbaab33"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="lista_8c.html#a96fd63ea840249de9d3bef634dbaab33">lista_remover_fim</a> (<a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *l)</td></tr>
+<tr class="memdesc:a96fd63ea840249de9d3bef634dbaab33"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove o último elemento da lista.  <br /></td></tr>
+<tr class="separator:a96fd63ea840249de9d3bef634dbaab33"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9a8203ebb20e3809f2a2fc63b930b54f" id="r_a9a8203ebb20e3809f2a2fc63b930b54f"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="lista_8c.html#a9a8203ebb20e3809f2a2fc63b930b54f">lista_consultar_inicio</a> (const <a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *l)</td></tr>
+<tr class="memdesc:a9a8203ebb20e3809f2a2fc63b930b54f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Consulta o primeiro elemento da lista sem removê-lo.  <br /></td></tr>
+<tr class="separator:a9a8203ebb20e3809f2a2fc63b930b54f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab93d6a041b407055fee5091a8eea38ce" id="r_ab93d6a041b407055fee5091a8eea38ce"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="lista_8c.html#ab93d6a041b407055fee5091a8eea38ce">lista_consultar_fim</a> (const <a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *l)</td></tr>
+<tr class="memdesc:ab93d6a041b407055fee5091a8eea38ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Consulta o último elemento da lista sem removê-lo.  <br /></td></tr>
+<tr class="separator:ab93d6a041b407055fee5091a8eea38ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af27d752266659c5e3f957cbf610f6681" id="r_af27d752266659c5e3f957cbf610f6681"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="lista_8c.html#af27d752266659c5e3f957cbf610f6681">lista_tamanho</a> (const <a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *l)</td></tr>
+<tr class="memdesc:af27d752266659c5e3f957cbf610f6681"><td class="mdescLeft">&#160;</td><td class="mdescRight">Consulta a quantidade de elementos da lista.  <br /></td></tr>
+<tr class="separator:af27d752266659c5e3f957cbf610f6681"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a33528ce4df27572e7f6d3f31c34050c4" id="r_a33528ce4df27572e7f6d3f31c34050c4"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="lista_8c.html#a33528ce4df27572e7f6d3f31c34050c4">lista_vazia</a> (const <a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *l)</td></tr>
+<tr class="memdesc:a33528ce4df27572e7f6d3f31c34050c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verifica se a lista está vazia.  <br /></td></tr>
+<tr class="separator:a33528ce4df27572e7f6d3f31c34050c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab43477e489c16c1187fb4d31a69fde70" id="r_ab43477e489c16c1187fb4d31a69fde70"><td class="memItemLeft" align="right" valign="top"><a class="el" href="lista__interno_8h.html#a3020fca858045abd38860fbd8a7c1383">No</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="lista_8c.html#ab43477e489c16c1187fb4d31a69fde70">lista_interno_inserir_antes</a> (<a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *l, <a class="el" href="lista__interno_8h.html#a3020fca858045abd38860fbd8a7c1383">No</a> *pos, void *item)</td></tr>
+<tr class="memdesc:ab43477e489c16c1187fb4d31a69fde70"><td class="mdescLeft">&#160;</td><td class="mdescRight">Insere um novo nó antes de uma posição específica.  <br /></td></tr>
+<tr class="separator:ab43477e489c16c1187fb4d31a69fde70"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7e451c0f6b7254b526b757c1941b5317" id="r_a7e451c0f6b7254b526b757c1941b5317"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="lista_8c.html#a7e451c0f6b7254b526b757c1941b5317">lista_interno_remover_no</a> (<a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *l, <a class="el" href="lista__interno_8h.html#a3020fca858045abd38860fbd8a7c1383">No</a> *<a class="el" href="structno.html">no</a>)</td></tr>
+<tr class="memdesc:a7e451c0f6b7254b526b757c1941b5317"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove um nó específico da lista.  <br /></td></tr>
+<tr class="separator:a7e451c0f6b7254b526b757c1941b5317"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<h2 class="groupheader">Documentação das funções</h2>
+<a id="ab93d6a041b407055fee5091a8eea38ce" name="ab93d6a041b407055fee5091a8eea38ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab93d6a041b407055fee5091a8eea38ce">&#9670;&#160;</a></span>lista_consultar_fim()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * lista_consultar_fim </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *&#160;</td>
+          <td class="paramname"><em>l</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Consulta o último elemento da lista sem removê-lo. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para a lista.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Ponteiro para o último elemento ou NULL se a lista estiver vazia ou se l for NULL. </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="lista_8c_source.html#l00192">192</a> do ficheiro <a class="el" href="lista_8c_source.html">lista.c</a>.</p>
+
+</div>
+</div>
+<a id="a9a8203ebb20e3809f2a2fc63b930b54f" name="a9a8203ebb20e3809f2a2fc63b930b54f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9a8203ebb20e3809f2a2fc63b930b54f">&#9670;&#160;</a></span>lista_consultar_inicio()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * lista_consultar_inicio </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *&#160;</td>
+          <td class="paramname"><em>l</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Consulta o primeiro elemento da lista sem removê-lo. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para a lista.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Ponteiro para o primeiro elemento ou NULL se a lista estiver vazia ou se l for NULL. </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="lista_8c_source.html#l00173">173</a> do ficheiro <a class="el" href="lista_8c_source.html">lista.c</a>.</p>
+
+</div>
+</div>
+<a id="a011f8e8dca2cc3c26701e8a78ed09999" name="a011f8e8dca2cc3c26701e8a78ed09999"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a011f8e8dca2cc3c26701e8a78ed09999">&#9670;&#160;</a></span>lista_criar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> * lista_criar </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cria uma nova lista vazia. </p>
+<dl class="section return"><dt>Retorna</dt><dd>Ponteiro para a lista criada ou NULL caso ocorra falha na alocação de memória. </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="lista_8c_source.html#l00011">11</a> do ficheiro <a class="el" href="lista_8c_source.html">lista.c</a>.</p>
+
+</div>
+</div>
+<a id="a0ab429372ed2b2a15c16d481d93ab783" name="a0ab429372ed2b2a15c16d481d93ab783"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ab429372ed2b2a15c16d481d93ab783">&#9670;&#160;</a></span>lista_destruir()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void lista_destruir </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> **&#160;</td>
+          <td class="paramname"><em>l</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void(*)(void *)&#160;</td>
+          <td class="paramname"><em>liberar</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Destrói uma lista e libera sua memória. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para o ponteiro da lista. </td></tr>
+    <tr><td class="paramname">liberar</td><td>Função opcional utilizada para liberar a memória dos elementos armazenados. Se for NULL, os elementos não serão liberados.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Se l ou *l forem NULL, a função não realiza nenhuma operação. Ao final, o ponteiro da lista será definido como NULL. </p>
+
+<p class="definition">Definido na linha <a class="el" href="lista_8c_source.html#l00047">47</a> do ficheiro <a class="el" href="lista_8c_source.html">lista.c</a>.</p>
+
+</div>
+</div>
+<a id="a0900043db32cbca470522a2f532e7d40" name="a0900043db32cbca470522a2f532e7d40"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0900043db32cbca470522a2f532e7d40">&#9670;&#160;</a></span>lista_inserir_fim()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70b">Status</a> lista_inserir_fim </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *&#160;</td>
+          <td class="paramname"><em>l</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname"><em>item</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Insere um elemento no fim da lista. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para a lista. </td></tr>
+    <tr><td class="paramname">item</td><td>Ponteiro para o elemento a ser inserido.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>STATUS_OK se a inserção for realizada com sucesso. </dd>
+<dd>
+STATUS_ERRO_PARAMETRO se l ou item forem NULL. </dd>
+<dd>
+STATUS_ERRO_ALOCACAO se ocorrer falha na alocação de memória. </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="lista_8c_source.html#l00108">108</a> do ficheiro <a class="el" href="lista_8c_source.html">lista.c</a>.</p>
+
+</div>
+</div>
+<a id="a18429675092b9480932e2f3c6d48dd6a" name="a18429675092b9480932e2f3c6d48dd6a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a18429675092b9480932e2f3c6d48dd6a">&#9670;&#160;</a></span>lista_inserir_inicio()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70b">Status</a> lista_inserir_inicio </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *&#160;</td>
+          <td class="paramname"><em>l</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname"><em>item</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Insere um elemento no início da lista. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para a lista. </td></tr>
+    <tr><td class="paramname">item</td><td>Ponteiro para o elemento a ser inserido.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>STATUS_OK se a inserção for realizada com sucesso. </dd>
+<dd>
+STATUS_ERRO_PARAMETRO se l ou item forem NULL. </dd>
+<dd>
+STATUS_ERRO_ALOCACAO se ocorrer falha na alocação de memória. </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="lista_8c_source.html#l00082">82</a> do ficheiro <a class="el" href="lista_8c_source.html">lista.c</a>.</p>
+
+</div>
+</div>
+<a id="ab43477e489c16c1187fb4d31a69fde70" name="ab43477e489c16c1187fb4d31a69fde70"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab43477e489c16c1187fb4d31a69fde70">&#9670;&#160;</a></span>lista_interno_inserir_antes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="lista__interno_8h.html#a3020fca858045abd38860fbd8a7c1383">No</a> * lista_interno_inserir_antes </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *&#160;</td>
+          <td class="paramname"><em>l</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="lista__interno_8h.html#a3020fca858045abd38860fbd8a7c1383">No</a> *&#160;</td>
+          <td class="paramname"><em>pos</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname"><em>item</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Insere um novo nó antes de uma posição específica. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para a lista. </td></tr>
+    <tr><td class="paramname">pos</td><td>Ponteiro para o nó antes do qual será feita a inserção. </td></tr>
+    <tr><td class="paramname">item</td><td>Ponteiro para o elemento que será armazenado.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Ponteiro para o novo nó ou NULL se ocorrer algum erro. </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="lista_8c_source.html#l00238">238</a> do ficheiro <a class="el" href="lista_8c_source.html">lista.c</a>.</p>
+
+</div>
+</div>
+<a id="a7e451c0f6b7254b526b757c1941b5317" name="a7e451c0f6b7254b526b757c1941b5317"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7e451c0f6b7254b526b757c1941b5317">&#9670;&#160;</a></span>lista_interno_remover_no()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * lista_interno_remover_no </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *&#160;</td>
+          <td class="paramname"><em>l</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="lista__interno_8h.html#a3020fca858045abd38860fbd8a7c1383">No</a> *&#160;</td>
+          <td class="paramname"><em>no</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Remove um nó específico da lista. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para a lista. </td></tr>
+    <tr><td class="paramname">no</td><td>Ponteiro para o nó que será removido.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Ponteiro para o elemento armazenado no nó removido, ou NULL se ocorrer algum erro.</dd></dl>
+<dl class="section note"><dt>Nota</dt><dd>A função libera a memória do nó, mas não do elemento armazenado. </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="lista_8c_source.html#l00263">263</a> do ficheiro <a class="el" href="lista_8c_source.html">lista.c</a>.</p>
+
+</div>
+</div>
+<a id="a96fd63ea840249de9d3bef634dbaab33" name="a96fd63ea840249de9d3bef634dbaab33"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a96fd63ea840249de9d3bef634dbaab33">&#9670;&#160;</a></span>lista_remover_fim()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * lista_remover_fim </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *&#160;</td>
+          <td class="paramname"><em>l</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Remove o último elemento da lista. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para a lista.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Ponteiro para o elemento removido ou NULL se a lista estiver vazia ou se l for NULL.</dd></dl>
+<dl class="section note"><dt>Nota</dt><dd>Remove o nó, mas não libera a memória do elemento armazenado. </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="lista_8c_source.html#l00154">154</a> do ficheiro <a class="el" href="lista_8c_source.html">lista.c</a>.</p>
+
+</div>
+</div>
+<a id="a4fbf0a1d0af316f3aff87891406a6d61" name="a4fbf0a1d0af316f3aff87891406a6d61"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4fbf0a1d0af316f3aff87891406a6d61">&#9670;&#160;</a></span>lista_remover_inicio()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * lista_remover_inicio </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *&#160;</td>
+          <td class="paramname"><em>l</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Remove o primeiro elemento da lista. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para a lista.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Ponteiro para o elemento removido ou NULL se a lista estiver vazia ou se l for NULL.</dd></dl>
+<dl class="section note"><dt>Nota</dt><dd>Remove o nó, mas não libera a memória do elemento armazenado. </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="lista_8c_source.html#l00134">134</a> do ficheiro <a class="el" href="lista_8c_source.html">lista.c</a>.</p>
+
+</div>
+</div>
+<a id="af27d752266659c5e3f957cbf610f6681" name="af27d752266659c5e3f957cbf610f6681"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af27d752266659c5e3f957cbf610f6681">&#9670;&#160;</a></span>lista_tamanho()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t lista_tamanho </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *&#160;</td>
+          <td class="paramname"><em>l</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Consulta a quantidade de elementos da lista. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para a lista.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Quantidade de elementos armazenados ou 0 se l for NULL. </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="lista_8c_source.html#l00209">209</a> do ficheiro <a class="el" href="lista_8c_source.html">lista.c</a>.</p>
+
+</div>
+</div>
+<a id="a33528ce4df27572e7f6d3f31c34050c4" name="a33528ce4df27572e7f6d3f31c34050c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33528ce4df27572e7f6d3f31c34050c4">&#9670;&#160;</a></span>lista_vazia()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool lista_vazia </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="lista_8h.html#a83d34a2ef405ccb8e18cf64ba8d2cb0d">Lista</a> *&#160;</td>
+          <td class="paramname"><em>l</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verifica se a lista está vazia. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Ponteiro para a lista.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>true se a lista estiver vazia ou se l for NULL. </dd>
+<dd>
+false caso contrário. </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="lista_8c_source.html#l00227">227</a> do ficheiro <a class="el" href="lista_8c_source.html">lista.c</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_422edf9cb873b0dd6c40cdadd19e3e83.html">lista</a></li><li class="navelem"><a class="el" href="lista_8c.html">lista.c</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

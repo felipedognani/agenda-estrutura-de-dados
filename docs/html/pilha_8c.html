@@ -1,0 +1,411 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Agenda de Tarefas - Estruturas de Dados: Referência ao ficheiro pilha/pilha.c</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Agenda de Tarefas - Estruturas de Dados
+   </div>
+   <div id="projectbrief">Aplicacao CLI em C11 com Lista Duplamente Encadeada Circular com Sentinela, Iterador e Pilha Dinamica</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Localizar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('pilha_8c.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">Estruturas de Dados</a> &#124;
+<a href="#func-members">Funções</a>  </div>
+  <div class="headertitle"><div class="title">Referência ao ficheiro pilha.c</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &lt;stdlib.h&gt;</code><br />
+<code>#include &lt;stdint.h&gt;</code><br />
+<code>#include &quot;<a class="el" href="pilha_8h_source.html">pilha.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Diagrama de dependências de inclusão para pilha.c:</div>
+<div class="dyncontent">
+<div class="center"><img src="pilha_8c__incl.png" border="0" usemap="#apilha_2pilha_8c" alt=""/></div>
+</div>
+</div>
+<p><a href="pilha_8c_source.html">Ir para o código fonte deste ficheiro.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Estruturas de Dados</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpilha.html">pilha</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:ad2fe1991961ed03b03c5def38c4383b3" id="r_ad2fe1991961ed03b03c5def38c4383b3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="pilha_8c.html#ad2fe1991961ed03b03c5def38c4383b3">pilha_vazia</a> (const <a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> *p)</td></tr>
+<tr class="memdesc:ad2fe1991961ed03b03c5def38c4383b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verifica se a pilha está vazia.  <br /></td></tr>
+<tr class="separator:ad2fe1991961ed03b03c5def38c4383b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a86a2e28749dbca85fa81fc8c3ecb25cb" id="r_a86a2e28749dbca85fa81fc8c3ecb25cb"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="pilha_8c.html#a86a2e28749dbca85fa81fc8c3ecb25cb">pilha_tamanho</a> (const <a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> *p)</td></tr>
+<tr class="memdesc:a86a2e28749dbca85fa81fc8c3ecb25cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Informa o tamanho da pilha.  <br /></td></tr>
+<tr class="separator:a86a2e28749dbca85fa81fc8c3ecb25cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abd56974fd82d064d9292bf57429ff62a" id="r_abd56974fd82d064d9292bf57429ff62a"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="pilha_8c.html#abd56974fd82d064d9292bf57429ff62a">pilha_topo</a> (const <a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> *p)</td></tr>
+<tr class="memdesc:abd56974fd82d064d9292bf57429ff62a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mostra o item que está no topo sem tirar da pilha.  <br /></td></tr>
+<tr class="separator:abd56974fd82d064d9292bf57429ff62a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3a990da246b7c28852ad567e120cffb6" id="r_a3a990da246b7c28852ad567e120cffb6"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="pilha_8c.html#a3a990da246b7c28852ad567e120cffb6">pilha_espiar</a> (const <a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> *p, size_t i)</td></tr>
+<tr class="memdesc:a3a990da246b7c28852ad567e120cffb6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mostra o item da posição que você escolher, item não é removido.  <br /></td></tr>
+<tr class="separator:a3a990da246b7c28852ad567e120cffb6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa6fcecdeee885341dd6df8d8fa026d06" id="r_aa6fcecdeee885341dd6df8d8fa026d06"><td class="memItemLeft" align="right" valign="top"><a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="pilha_8c.html#aa6fcecdeee885341dd6df8d8fa026d06">pilha_criar</a> (void)</td></tr>
+<tr class="memdesc:aa6fcecdeee885341dd6df8d8fa026d06"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria uma pilha vazia.  <br /></td></tr>
+<tr class="separator:aa6fcecdeee885341dd6df8d8fa026d06"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6599a9fb564a5cd3a624e4be66533397" id="r_a6599a9fb564a5cd3a624e4be66533397"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="pilha_8c.html#a6599a9fb564a5cd3a624e4be66533397">pilha_destruir</a> (<a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> **p, void(*liberar)(void *))</td></tr>
+<tr class="memdesc:a6599a9fb564a5cd3a624e4be66533397"><td class="mdescLeft">&#160;</td><td class="mdescRight">Libera a pilha e, se precisar, os itens que restam nela.  <br /></td></tr>
+<tr class="separator:a6599a9fb564a5cd3a624e4be66533397"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac515be8aaae820df1072e260dedc4e43" id="r_ac515be8aaae820df1072e260dedc4e43"><td class="memItemLeft" align="right" valign="top"><a class="el" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70b">Status</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="pilha_8c.html#ac515be8aaae820df1072e260dedc4e43">pilha_empilhar</a> (<a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> *p, void *item)</td></tr>
+<tr class="memdesc:ac515be8aaae820df1072e260dedc4e43"><td class="mdescLeft">&#160;</td><td class="mdescRight">Coloca o item no topo da pilha, que cresce sozinha.  <br /></td></tr>
+<tr class="separator:ac515be8aaae820df1072e260dedc4e43"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a60620bd77b3dc45c26920fdf694dfb8f" id="r_a60620bd77b3dc45c26920fdf694dfb8f"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="pilha_8c.html#a60620bd77b3dc45c26920fdf694dfb8f">pilha_desempilhar</a> (<a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> *p)</td></tr>
+<tr class="memdesc:a60620bd77b3dc45c26920fdf694dfb8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retira o item do topo da pilha e o devolve.  <br /></td></tr>
+<tr class="separator:a60620bd77b3dc45c26920fdf694dfb8f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<h2 class="groupheader">Documentação das funções</h2>
+<a id="aa6fcecdeee885341dd6df8d8fa026d06" name="aa6fcecdeee885341dd6df8d8fa026d06"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6fcecdeee885341dd6df8d8fa026d06">&#9670;&#160;</a></span>pilha_criar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> * pilha_criar </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cria uma pilha vazia. </p>
+<dl class="section return"><dt>Retorna</dt><dd>ponteiro para a nova pilha, ou NULL se faltar memória; quem a recebe é responsável por liberá-la com pilha_destruir </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="pilha_8c_source.html#l00045">45</a> do ficheiro <a class="el" href="pilha_8c_source.html">pilha.c</a>.</p>
+
+</div>
+</div>
+<a id="a60620bd77b3dc45c26920fdf694dfb8f" name="a60620bd77b3dc45c26920fdf694dfb8f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a60620bd77b3dc45c26920fdf694dfb8f">&#9670;&#160;</a></span>pilha_desempilhar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * pilha_desempilhar </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> *&#160;</td>
+          <td class="paramname"><em>p</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Retira o item do topo da pilha e o devolve. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">p</td><td>pilha a qual retirar o item que pode ser NULL </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>ponteiro para o item que estava no topo, que vira de quem o recebeu (deve liberar quando não precisar mais); NULL se a pilha estiver vazia ou p for NULL </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="pilha_8c_source.html#l00110">110</a> do ficheiro <a class="el" href="pilha_8c_source.html">pilha.c</a>.</p>
+
+</div>
+</div>
+<a id="a6599a9fb564a5cd3a624e4be66533397" name="a6599a9fb564a5cd3a624e4be66533397"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6599a9fb564a5cd3a624e4be66533397">&#9670;&#160;</a></span>pilha_destruir()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void pilha_destruir </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> **&#160;</td>
+          <td class="paramname"><em>p</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void(*)(void *)&#160;</td>
+          <td class="paramname"><em>liberar</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Libera a pilha e, se precisar, os itens que restam nela. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">p</td><td>endereço do ponteiro da pilha, no final, *p vira NULL (p e *p podem ser NULL, e nesse caso não acontece nada) </td></tr>
+    <tr><td class="paramname">liberar</td><td>Libera cada item restante (ex.: tarefa_destruir), caso seja NULL, os itens não são liberados </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definido na linha <a class="el" href="pilha_8c_source.html#l00065">65</a> do ficheiro <a class="el" href="pilha_8c_source.html">pilha.c</a>.</p>
+
+</div>
+</div>
+<a id="ac515be8aaae820df1072e260dedc4e43" name="ac515be8aaae820df1072e260dedc4e43"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac515be8aaae820df1072e260dedc4e43">&#9670;&#160;</a></span>pilha_empilhar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70b">Status</a> pilha_empilhar </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> *&#160;</td>
+          <td class="paramname"><em>p</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname"><em>item</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Coloca o item no topo da pilha, que cresce sozinha. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">p</td><td>pilha que recebe o item, que não pode ser NULL </td></tr>
+    <tr><td class="paramname">item</td><td>item a guardar (não pode ser NULL), caso certo, passa a pertencer à pilha </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>STATUS_OK se empilhou; STATUS_ERRO_PARAMETRO se p ou item for NULL; STATUS_ERRO_ALOCACAO se faltou memória para crescer (a pilha permanece intacta e o item continua sendo de quem chamou) </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="pilha_8c_source.html#l00082">82</a> do ficheiro <a class="el" href="pilha_8c_source.html">pilha.c</a>.</p>
+
+</div>
+</div>
+<a id="a3a990da246b7c28852ad567e120cffb6" name="a3a990da246b7c28852ad567e120cffb6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a990da246b7c28852ad567e120cffb6">&#9670;&#160;</a></span>pilha_espiar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * pilha_espiar </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> *&#160;</td>
+          <td class="paramname"><em>p</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>i</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Mostra o item da posição que você escolher, item não é removido. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">p</td><td>É a pilha a qual estamos escolhendo o item, pode ser NULL </td></tr>
+    <tr><td class="paramname">i</td><td>É a posição do item contado a partir do topo, vai de 0 a tamanho-1 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Devolve o ponteiro para o item dessa posição que não deve ser liberado, i muito grande ou p = NULL, devolve NULL </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="pilha_8c_source.html#l00037">37</a> do ficheiro <a class="el" href="pilha_8c_source.html">pilha.c</a>.</p>
+
+</div>
+</div>
+<a id="a86a2e28749dbca85fa81fc8c3ecb25cb" name="a86a2e28749dbca85fa81fc8c3ecb25cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a86a2e28749dbca85fa81fc8c3ecb25cb">&#9670;&#160;</a></span>pilha_tamanho()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t pilha_tamanho </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> *&#160;</td>
+          <td class="paramname"><em>p</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Informa o tamanho da pilha. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">p</td><td>É a pilha que estamos consultando o tamanho, pode ser NULL </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Retorna a quantidade de itens da pilha, se for NULL, devolve 0 </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="pilha_8c_source.html#l00021">21</a> do ficheiro <a class="el" href="pilha_8c_source.html">pilha.c</a>.</p>
+
+</div>
+</div>
+<a id="abd56974fd82d064d9292bf57429ff62a" name="abd56974fd82d064d9292bf57429ff62a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abd56974fd82d064d9292bf57429ff62a">&#9670;&#160;</a></span>pilha_topo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * pilha_topo </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> *&#160;</td>
+          <td class="paramname"><em>p</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Mostra o item que está no topo sem tirar da pilha. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">p</td><td>É a pilha da qual estamos vendo o item do topo, pode ser NULL </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Devolve um ponteiro do topo que não deve ser liberado, se pilha vazia ou p NULL, devolve NULL </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="pilha_8c_source.html#l00029">29</a> do ficheiro <a class="el" href="pilha_8c_source.html">pilha.c</a>.</p>
+
+</div>
+</div>
+<a id="ad2fe1991961ed03b03c5def38c4383b3" name="ad2fe1991961ed03b03c5def38c4383b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad2fe1991961ed03b03c5def38c4383b3">&#9670;&#160;</a></span>pilha_vazia()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool pilha_vazia </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="pilha_8h.html#a849db2ca011b86818c84a6a17263eb77">Pilha</a> *&#160;</td>
+          <td class="paramname"><em>p</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verifica se a pilha está vazia. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">p</td><td>É a pilha a consultar, pode ser NULL </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>true se não houver itens ou se p for NULL, false se houver itens </dd></dl>
+
+<p class="definition">Definido na linha <a class="el" href="pilha_8c_source.html#l00013">13</a> do ficheiro <a class="el" href="pilha_8c_source.html">pilha.c</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_5cbf2ec91990be6f77cd7e620f860e92.html">pilha</a></li><li class="navelem"><a class="el" href="pilha_8c.html">pilha.c</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

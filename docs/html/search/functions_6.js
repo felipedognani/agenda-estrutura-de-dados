@@ -1,0 +1,11 @@
+var searchData=
+[
+  ['tarefa_5fconcluida_0',['tarefa_concluida',['../tarefa_8h.html#ad850021b5a94faac8f31c053d1187946',1,'tarefa_concluida(const Tarefa *t):&#160;tarefa.c'],['../tarefa_8c.html#ad850021b5a94faac8f31c053d1187946',1,'tarefa_concluida(const Tarefa *t):&#160;tarefa.c']]],
+  ['tarefa_5fconcluir_1',['tarefa_concluir',['../tarefa_8h.html#a613a9e6e9496d17126ccd272d85626c1',1,'tarefa_concluir(Tarefa *t, int data):&#160;tarefa.c'],['../tarefa_8c.html#a613a9e6e9496d17126ccd272d85626c1',1,'tarefa_concluir(Tarefa *t, int data):&#160;tarefa.c']]],
+  ['tarefa_5fcriar_2',['tarefa_criar',['../tarefa_8h.html#a218f6f4b8a478c32656431dcb3e1676a',1,'tarefa_criar(const char *titulo, Prioridade prioridade):&#160;tarefa.c'],['../tarefa_8c.html#a218f6f4b8a478c32656431dcb3e1676a',1,'tarefa_criar(const char *titulo, Prioridade prioridade):&#160;tarefa.c']]],
+  ['tarefa_5fdata_5fconclusao_3',['tarefa_data_conclusao',['../tarefa_8h.html#a33fe34c7627a0b124cfd15a0402f3cf0',1,'tarefa_data_conclusao(const Tarefa *t):&#160;tarefa.c'],['../tarefa_8c.html#a33fe34c7627a0b124cfd15a0402f3cf0',1,'tarefa_data_conclusao(const Tarefa *t):&#160;tarefa.c']]],
+  ['tarefa_5fdestruir_4',['tarefa_destruir',['../tarefa_8h.html#a69010777432fa89671c001a913112774',1,'tarefa_destruir(void *t):&#160;tarefa.c'],['../tarefa_8c.html#a69010777432fa89671c001a913112774',1,'tarefa_destruir(void *t):&#160;tarefa.c']]],
+  ['tarefa_5fprioridade_5',['tarefa_prioridade',['../tarefa_8h.html#af35b417d950747c131ef53d2e18d39b1',1,'tarefa_prioridade(const Tarefa *t):&#160;tarefa.c'],['../tarefa_8c.html#af35b417d950747c131ef53d2e18d39b1',1,'tarefa_prioridade(const Tarefa *t):&#160;tarefa.c']]],
+  ['tarefa_5fprioridade_5fnome_6',['tarefa_prioridade_nome',['../tarefa_8h.html#a2640d6eaca6e847ea6d9abcb7548800d',1,'tarefa_prioridade_nome(Prioridade p):&#160;tarefa.c'],['../tarefa_8c.html#a2640d6eaca6e847ea6d9abcb7548800d',1,'tarefa_prioridade_nome(Prioridade p):&#160;tarefa.c']]],
+  ['tarefa_5ftitulo_7',['tarefa_titulo',['../tarefa_8h.html#ab83ea97cf2d64e90f3ccc4918ad4ecdc',1,'tarefa_titulo(const Tarefa *t):&#160;tarefa.c'],['../tarefa_8c.html#ab83ea97cf2d64e90f3ccc4918ad4ecdc',1,'tarefa_titulo(const Tarefa *t):&#160;tarefa.c']]]
+];
