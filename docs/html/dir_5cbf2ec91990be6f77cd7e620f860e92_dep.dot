@@ -1,0 +1,11 @@
+digraph "pilha"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  compound=true
+  dir_5cbf2ec91990be6f77cd7e620f860e92 [label="pilha", fillcolor="#edf0f7", color="grey25", style="filled,bold", URL="dir_5cbf2ec91990be6f77cd7e620f860e92.html",tooltip=""];
+  dir_d44c64559bbebec7f509842c48db8b23 [label="include", fillcolor="#edf0f7", color="grey25", style="filled", URL="dir_d44c64559bbebec7f509842c48db8b23.html",tooltip=""];
+  dir_5cbf2ec91990be6f77cd7e620f860e92->dir_d44c64559bbebec7f509842c48db8b23 [headlabel="5", labeldistance=1.5 headhref="dir_000004_000001.html" href="dir_000004_000001.html" color="steelblue1" fontcolor="steelblue1"];
+}

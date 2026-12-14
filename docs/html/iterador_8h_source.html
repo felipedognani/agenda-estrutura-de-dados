@@ -1,0 +1,157 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Agenda de Tarefas - Estruturas de Dados: Código-Fonte de include/iterador.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Agenda de Tarefas - Estruturas de Dados
+   </div>
+   <div id="projectbrief">Aplicacao CLI em C11 com Lista Duplamente Encadeada Circular com Sentinela, Iterador e Pilha Dinamica</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Localizar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('iterador_8h_source.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">iterador.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="iterador_8h.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef ITERADOR_H</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define ITERADOR_H</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;stdbool.h&gt;</span>   <span class="comment">/* bool */</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;stddef.h&gt;</span>    <span class="comment">/* size_t */</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="lista_8h.html">lista.h</a>&quot;</span>     <span class="comment">/* Lista */</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="status_8h.html">status.h</a>&quot;</span>    <span class="comment">/* Status */</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="iterador_8h.html#a10d837f47e80fa0ae9a68e592dcd699d">   28</a></span><span class="keyword">typedef</span> <span class="keyword">struct </span><a class="code hl_struct" href="structiterador.html">iterador</a> <a class="code hl_struct" href="structiterador.html">Iterador</a>;   <span class="comment">/* tipo opaco, definido em iterador.c */</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><a class="code hl_struct" href="structiterador.html">Iterador</a> *<a class="code hl_function" href="iterador_8h.html#ab478d3493ad4d4e187da30bede8e3c51">iterador_criar</a>(<a class="code hl_struct" href="structlista.html">Lista</a> *l);</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="keywordtype">void</span> <a class="code hl_function" href="iterador_8h.html#a55a199af1ff8affeab2d2dbca9899a85">iterador_destruir</a>(<a class="code hl_struct" href="structiterador.html">Iterador</a> **it);</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span><span class="keywordtype">void</span> <a class="code hl_function" href="iterador_8h.html#a98860ca91d96e64f072df9589ea55304">iterador_reiniciar</a>(<a class="code hl_struct" href="structiterador.html">Iterador</a> *it);</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span> </div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="keywordtype">bool</span> <a class="code hl_function" href="iterador_8h.html#a03adf09ca8a125ed791d3b307f53c1ff">iterador_valido</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structiterador.html">Iterador</a> *it);</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span> </div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span><span class="keywordtype">void</span> *<a class="code hl_function" href="iterador_8h.html#aa92e4bedad2bff371369f78617d04b32">iterador_obter</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structiterador.html">Iterador</a> *it);</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span> </div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span><span class="keywordtype">size_t</span> <a class="code hl_function" href="iterador_8h.html#ab323236fa3420791853bb597a132aba5">iterador_indice</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structiterador.html">Iterador</a> *it);</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span> </div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span><span class="keywordtype">void</span> <a class="code hl_function" href="iterador_8h.html#ad0e708d06db751e1e19b4c63c4a522d4">iterador_proximo</a>(<a class="code hl_struct" href="structiterador.html">Iterador</a> *it);</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span> </div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span><span class="keywordtype">void</span> <a class="code hl_function" href="iterador_8h.html#a487796611076e2474169dcd113ccf3dc">iterador_anterior</a>(<a class="code hl_struct" href="structiterador.html">Iterador</a> *it);</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span> </div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span><a class="code hl_enumeration" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70b">Status</a> <a class="code hl_function" href="iterador_8h.html#af5588f00e59fb038f0dde29d93ef19af">iterador_inserir_antes</a>(<a class="code hl_struct" href="structiterador.html">Iterador</a> *it, <span class="keywordtype">void</span> *item);</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span> </div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span><span class="keywordtype">void</span> *<a class="code hl_function" href="iterador_8h.html#af5b0be2e7effb1a1827444723628d44b">iterador_remover</a>(<a class="code hl_struct" href="structiterador.html">Iterador</a> *it);</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span> </div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span><span class="preprocessor">#endif </span><span class="comment">/* ITERADOR_H */</span><span class="preprocessor"></span></div>
+<div class="ttc" id="aiterador_8h_html_a03adf09ca8a125ed791d3b307f53c1ff"><div class="ttname"><a href="iterador_8h.html#a03adf09ca8a125ed791d3b307f53c1ff">iterador_valido</a></div><div class="ttdeci">bool iterador_valido(const Iterador *it)</div><div class="ttdoc">Informa se há um elemento atual.</div><div class="ttdef"><b>Definição</b> <a href="iterador_8c_source.html#l00043">iterador.c:43</a></div></div>
+<div class="ttc" id="aiterador_8h_html_a487796611076e2474169dcd113ccf3dc"><div class="ttname"><a href="iterador_8h.html#a487796611076e2474169dcd113ccf3dc">iterador_anterior</a></div><div class="ttdeci">void iterador_anterior(Iterador *it)</div><div class="ttdoc">Volta para o elemento anterior.</div><div class="ttdef"><b>Definição</b> <a href="iterador_8c_source.html#l00073">iterador.c:73</a></div></div>
+<div class="ttc" id="aiterador_8h_html_a55a199af1ff8affeab2d2dbca9899a85"><div class="ttname"><a href="iterador_8h.html#a55a199af1ff8affeab2d2dbca9899a85">iterador_destruir</a></div><div class="ttdeci">void iterador_destruir(Iterador **it)</div><div class="ttdoc">Destrói o iterador e põe *it = NULL.</div><div class="ttdef"><b>Definição</b> <a href="iterador_8c_source.html#l00025">iterador.c:25</a></div></div>
+<div class="ttc" id="aiterador_8h_html_a98860ca91d96e64f072df9589ea55304"><div class="ttname"><a href="iterador_8h.html#a98860ca91d96e64f072df9589ea55304">iterador_reiniciar</a></div><div class="ttdeci">void iterador_reiniciar(Iterador *it)</div><div class="ttdoc">Volta o iterador para o primeiro elemento (índice 0).</div><div class="ttdef"><b>Definição</b> <a href="iterador_8c_source.html#l00034">iterador.c:34</a></div></div>
+<div class="ttc" id="aiterador_8h_html_aa92e4bedad2bff371369f78617d04b32"><div class="ttname"><a href="iterador_8h.html#aa92e4bedad2bff371369f78617d04b32">iterador_obter</a></div><div class="ttdeci">void * iterador_obter(const Iterador *it)</div><div class="ttdoc">Consulta o item atual, sem removê-lo.</div><div class="ttdef"><b>Definição</b> <a href="iterador_8c_source.html#l00048">iterador.c:48</a></div></div>
+<div class="ttc" id="aiterador_8h_html_ab323236fa3420791853bb597a132aba5"><div class="ttname"><a href="iterador_8h.html#ab323236fa3420791853bb597a132aba5">iterador_indice</a></div><div class="ttdeci">size_t iterador_indice(const Iterador *it)</div><div class="ttdoc">Consulta a posição do atual, contada a partir de 0.</div><div class="ttdef"><b>Definição</b> <a href="iterador_8c_source.html#l00056">iterador.c:56</a></div></div>
+<div class="ttc" id="aiterador_8h_html_ab478d3493ad4d4e187da30bede8e3c51"><div class="ttname"><a href="iterador_8h.html#ab478d3493ad4d4e187da30bede8e3c51">iterador_criar</a></div><div class="ttdeci">Iterador * iterador_criar(Lista *l)</div><div class="ttdoc">Cria um iterador posicionado no primeiro elemento da lista.</div><div class="ttdef"><b>Definição</b> <a href="iterador_8c_source.html#l00011">iterador.c:11</a></div></div>
+<div class="ttc" id="aiterador_8h_html_ad0e708d06db751e1e19b4c63c4a522d4"><div class="ttname"><a href="iterador_8h.html#ad0e708d06db751e1e19b4c63c4a522d4">iterador_proximo</a></div><div class="ttdeci">void iterador_proximo(Iterador *it)</div><div class="ttdoc">Avança para o próximo elemento.</div><div class="ttdef"><b>Definição</b> <a href="iterador_8c_source.html#l00064">iterador.c:64</a></div></div>
+<div class="ttc" id="aiterador_8h_html_af5588f00e59fb038f0dde29d93ef19af"><div class="ttname"><a href="iterador_8h.html#af5588f00e59fb038f0dde29d93ef19af">iterador_inserir_antes</a></div><div class="ttdeci">Status iterador_inserir_antes(Iterador *it, void *item)</div><div class="ttdoc">Insere um item imediatamente antes do atual.</div><div class="ttdef"><b>Definição</b> <a href="iterador_8c_source.html#l00085">iterador.c:85</a></div></div>
+<div class="ttc" id="aiterador_8h_html_af5b0be2e7effb1a1827444723628d44b"><div class="ttname"><a href="iterador_8h.html#af5b0be2e7effb1a1827444723628d44b">iterador_remover</a></div><div class="ttdeci">void * iterador_remover(Iterador *it)</div><div class="ttdoc">Remove o elemento atual e avança para o seguinte.</div><div class="ttdef"><b>Definição</b> <a href="iterador_8c_source.html#l00105">iterador.c:105</a></div></div>
+<div class="ttc" id="alista_8h_html"><div class="ttname"><a href="lista_8h.html">lista.h</a></div><div class="ttdoc">TAD Lista: duplamente encadeada, circular, com nó sentinela.</div></div>
+<div class="ttc" id="astatus_8h_html"><div class="ttname"><a href="status_8h.html">status.h</a></div><div class="ttdoc">Define os códigos de retorno das funções.</div></div>
+<div class="ttc" id="astatus_8h_html_a67a0db04d321a74b7e7fcfd3f1a3f70b"><div class="ttname"><a href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70b">Status</a></div><div class="ttdeci">Status</div><div class="ttdef"><b>Definição</b> <a href="status_8h_source.html#l00006">status.h:6</a></div></div>
+<div class="ttc" id="astructiterador_html"><div class="ttname"><a href="structiterador.html">iterador</a></div><div class="ttdef"><b>Definição</b> <a href="iterador_8c_source.html#l00005">iterador.c:5</a></div></div>
+<div class="ttc" id="astructlista_html"><div class="ttname"><a href="structlista.html">lista</a></div><div class="ttdoc">Define a estrutura interna da lista.</div><div class="ttdef"><b>Definição</b> <a href="lista__interno_8h_source.html#l00029">lista_interno.h:29</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="iterador_8h.html">iterador.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

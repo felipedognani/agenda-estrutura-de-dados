@@ -1,0 +1,132 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Agenda de Tarefas - Estruturas de Dados: Código-Fonte de include/status.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Agenda de Tarefas - Estruturas de Dados
+   </div>
+   <div id="projectbrief">Aplicacao CLI em C11 com Lista Duplamente Encadeada Circular com Sentinela, Iterador e Pilha Dinamica</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Localizar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('status_8h_source.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">status.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="status_8h.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef STATUS_H</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define STATUS_H</span></div>
+<div class="foldopen" id="foldopen00006" data-start="{" data-end="};">
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno"><a class="line" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70b">    6</a></span><span class="keyword">typedef</span> <span class="keyword">enum</span> {</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno"><a class="line" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70ba7e4a42e3b6dd63708c64cf3db6f69566">    7</a></span>    <a class="code hl_enumvalue" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70ba7e4a42e3b6dd63708c64cf3db6f69566">STATUS_OK</a>, </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno"><a class="line" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70ba9772e7a2791d52786b984fc7d77709c1">    8</a></span>    <a class="code hl_enumvalue" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70ba9772e7a2791d52786b984fc7d77709c1">STATUS_ERRO_ALOCACAO</a>, </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno"><a class="line" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70bab470aa77cd73ec4ec31b6000c2d7866e">    9</a></span>    <a class="code hl_enumvalue" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70bab470aa77cd73ec4ec31b6000c2d7866e">STATUS_ERRO_PARAMETRO</a>, </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70ba9fbadc6a6b3efdad6171fcacdf6070fc">   10</a></span>    <a class="code hl_enumvalue" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70ba9fbadc6a6b3efdad6171fcacdf6070fc">STATUS_ERRO_VAZIA</a>, </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>    <a class="code hl_enumvalue" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70ba9b9939f7bfaab5a4feab4571c73cbff1">STATUS_ERRO_POSICAO</a> </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70ba9b9939f7bfaab5a4feab4571c73cbff1">   12</a></span>} <a class="code hl_enumeration" href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70b">Status</a>;</div>
+</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#endif </span><span class="comment">/* STATUS_H */</span><span class="preprocessor"></span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
+<div class="ttc" id="astatus_8h_html_a67a0db04d321a74b7e7fcfd3f1a3f70b"><div class="ttname"><a href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70b">Status</a></div><div class="ttdeci">Status</div><div class="ttdef"><b>Definição</b> <a href="status_8h_source.html#l00006">status.h:6</a></div></div>
+<div class="ttc" id="astatus_8h_html_a67a0db04d321a74b7e7fcfd3f1a3f70ba7e4a42e3b6dd63708c64cf3db6f69566"><div class="ttname"><a href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70ba7e4a42e3b6dd63708c64cf3db6f69566">STATUS_OK</a></div><div class="ttdeci">@ STATUS_OK</div><div class="ttdoc">Operação concluída com sucesso!</div><div class="ttdef"><b>Definição</b> <a href="status_8h_source.html#l00007">status.h:7</a></div></div>
+<div class="ttc" id="astatus_8h_html_a67a0db04d321a74b7e7fcfd3f1a3f70ba9772e7a2791d52786b984fc7d77709c1"><div class="ttname"><a href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70ba9772e7a2791d52786b984fc7d77709c1">STATUS_ERRO_ALOCACAO</a></div><div class="ttdeci">@ STATUS_ERRO_ALOCACAO</div><div class="ttdoc">Malloc/realloc falhou, estrutura permanece intacta.</div><div class="ttdef"><b>Definição</b> <a href="status_8h_source.html#l00008">status.h:8</a></div></div>
+<div class="ttc" id="astatus_8h_html_a67a0db04d321a74b7e7fcfd3f1a3f70ba9b9939f7bfaab5a4feab4571c73cbff1"><div class="ttname"><a href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70ba9b9939f7bfaab5a4feab4571c73cbff1">STATUS_ERRO_POSICAO</a></div><div class="ttdeci">@ STATUS_ERRO_POSICAO</div><div class="ttdoc">Erro, posição inexistente.</div><div class="ttdef"><b>Definição</b> <a href="status_8h_source.html#l00012">status.h:11</a></div></div>
+<div class="ttc" id="astatus_8h_html_a67a0db04d321a74b7e7fcfd3f1a3f70ba9fbadc6a6b3efdad6171fcacdf6070fc"><div class="ttname"><a href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70ba9fbadc6a6b3efdad6171fcacdf6070fc">STATUS_ERRO_VAZIA</a></div><div class="ttdeci">@ STATUS_ERRO_VAZIA</div><div class="ttdoc">Operação inválida pela estrutura estar vazia.</div><div class="ttdef"><b>Definição</b> <a href="status_8h_source.html#l00010">status.h:10</a></div></div>
+<div class="ttc" id="astatus_8h_html_a67a0db04d321a74b7e7fcfd3f1a3f70bab470aa77cd73ec4ec31b6000c2d7866e"><div class="ttname"><a href="status_8h.html#a67a0db04d321a74b7e7fcfd3f1a3f70bab470aa77cd73ec4ec31b6000c2d7866e">STATUS_ERRO_PARAMETRO</a></div><div class="ttdeci">@ STATUS_ERRO_PARAMETRO</div><div class="ttdoc">Parâmetro inválido, lista, pilha ou item NULL.</div><div class="ttdef"><b>Definição</b> <a href="status_8h_source.html#l00009">status.h:9</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="status_8h.html">status.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>
