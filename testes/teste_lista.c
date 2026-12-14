@@ -14,7 +14,7 @@ int main(void) {
     Lista *lista = lista_criar();
 
     assert(lista != NULL);
-    assert(lista_esta_vazia(lista));
+    assert(lista_vazia(lista));
     assert(lista_tamanho(lista) == 0);
 
     printf("OK! Lista criada e vazia.\n\n");
@@ -32,7 +32,7 @@ int main(void) {
     assert(lista_inserir_fim(lista, &c) == STATUS_OK);
 
     assert(lista_tamanho(lista) == 3);
-    assert(!lista_esta_vazia(lista));
+    assert(!lista_vazia(lista));
 
     printf("OK! Tres elementos inseridos.\n\n");
 
@@ -85,7 +85,7 @@ int main(void) {
 
     assert(removido == &a);
     assert(lista_tamanho(lista) == 0);
-    assert(lista_esta_vazia(lista));
+    assert(lista_vazia(lista));
 
     printf("OK! Lista voltou a ficar vazia.\n\n");
 

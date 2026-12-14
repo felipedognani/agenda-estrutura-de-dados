@@ -1,6 +1,9 @@
-
 #ifndef LISTA_H
 #define LISTA_H
+
+/** @file lista.h
+ *  @brief TAD Lista: duplamente encadeada, circular, com nó sentinela.
+ */
 
 #include <stddef.h>
 #include <stdbool.h>
@@ -116,6 +119,6 @@ size_t lista_tamanho(const Lista *l);
  * @return true se a lista estiver vazia ou se l for NULL.
  * @return false caso contrário.
  */
-bool lista_esta_vazia(const Lista *l);
+bool lista_vazia(const Lista *l);
 
 #endif /* LISTA_H */
