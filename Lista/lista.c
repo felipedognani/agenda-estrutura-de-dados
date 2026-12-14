@@ -224,7 +224,7 @@ size_t lista_tamanho(const Lista *l){
  * @return true se a lista estiver vazia ou se l for NULL.
  * @return false caso contrário.
  */
-bool lista_esta_vazia(const Lista *l){
+bool lista_vazia(const Lista *l){
 
 
     if(l == NULL || l->tamanho == 0){

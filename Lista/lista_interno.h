@@ -1,9 +1,13 @@
-
 #ifndef LISTA_INTERNO_H
 #define LISTA_INTERNO_H
-
+ 
+/** @file lista_interno.h
+ *  @brief Parte privada da Lista: structs e operações sobre nós.
+ *         Só lista.c e iterador.c podem incluir este arquivo.
+ */
+ 
 #include "lista.h"
-
+ 
 /**
  * @brief Define um nó da lista duplamente encadeada.
  *
@@ -15,7 +19,7 @@ typedef struct no {
     struct no *anterior;
     struct no *proximo;
 } No;
-
+ 
 /**
  * @brief Define a estrutura interna da lista.
  *
@@ -25,9 +29,8 @@ typedef struct no {
 struct lista {
     No *sentinela;
     size_t tamanho;
-
 };
-
+ 
 /**
  * @brief Insere um novo nó antes de uma posição específica.
  *
@@ -38,7 +41,7 @@ struct lista {
  * @return Ponteiro para o novo nó ou NULL se ocorrer algum erro.
  */
 No *lista_interno_inserir_antes(Lista *l, No *pos, void *item);
-
+ 
 /**
  * @brief Remove um nó específico da lista.
  *
@@ -51,7 +54,6 @@ No *lista_interno_inserir_antes(Lista *l, No *pos, void *item);
  * @note A função libera a memória do nó, mas não do elemento armazenado.
  */
 void *lista_interno_remover_no(Lista *l, No *no);
-
-
-
+ 
 #endif /* LISTA_INTERNO_H */
+ 
